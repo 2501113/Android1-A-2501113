@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <Button
+        android:id="@+id/btnReport1"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Report 1 (최대공약수/최소공배수)" />
+
+    <Button
+        android:id="@+id/btnReport2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Report 2 (BMI)" />
+
+    <Button
+        android:id="@+id/btnReport3"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Report 3 (온도 변환)" />
+</LinearLayout>

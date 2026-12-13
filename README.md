@@ -6,11 +6,11 @@
 | 주차 | 내용 |
 |---|---|
 | Week02 | 수업 코드 |
-| Week03 | Report (View) — 보고서 + APK |
-| Week04 | Report (진행 상태 Widget) — 보고서 + APK |
-| Week05 | Report (Dialog) — 보고서 + APK |
-| Week06 | Report (ListView) — 프로젝트 + 보고서 + APK |
+| Week03 | Report (View) |
+| Week04 | Report (진행 상태 Widget) |
+| Week05 | Report (Dialog) |
+| Week06 | Report (ListView) |
 | Week07 | 수업 코드 |
-| Week10 | Report (ViewPager2 + TabLayout) — 프로젝트 + 보고서 + APK |
-| Week11 | Report (Broadcast) — 프로젝트 + 보고서 + APK |
+| Week10 | Report (ViewPager2 + TabLayout) |
+| Week11 | Report (Broadcast) |
 | Week12 ~ Week14 | 수업 코드 |

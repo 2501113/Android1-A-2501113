@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="12dp">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="몸무게(Kg)"
+        android:textColor="#0000FF"
+        android:textSize="18sp" />
+
+    <SeekBar
+        android:id="@+id/seekWeight"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:max="230" />
+
+    <TextView
+        android:id="@+id/txtWeight"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="35.0 Kg"
+        android:textColor="#0000FF"
+        android:textSize="18sp" />
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="16dp"
+        android:text="키(Cm)"
+        android:textColor="#0000FF"
+        android:textSize="18sp" />
+
+    <SeekBar
+        android:id="@+id/seekHeight"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:max="280" />
+
+
+    <TextView
+        android:id="@+id/txtHeight"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="90.0 Cm"
+        android:textColor="#0000FF"
+        android:textSize="18sp" />
+
+    <TextView
+        android:id="@+id/txtBmi"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:textColor="#0000FF"
+        android:textSize="18sp" />
+</LinearLayout>

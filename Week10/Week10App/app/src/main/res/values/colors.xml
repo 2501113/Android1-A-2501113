@@ -1,0 +1,7 @@
+<resources>
+    <color name="bar">#212121</color>
+    <color name="accent">#009688</color>
+    <color name="tab_home">#8BC34A</color>
+    <color name="tab_chat">#FFC4A0</color>
+    <color name="tab_blue">#1E90FF</color>
+</resources>

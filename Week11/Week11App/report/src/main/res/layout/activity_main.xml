@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="16dp">
+
+    <TextView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="16dp"
+        android:gravity="center"
+        android:text="11주차 Report (2501113 HORUZ AHMET KEREM)"
+        android:textSize="16sp" />
+
+    <Button
+        android:id="@+id/btnReport2"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Report 2 (Battery 상태)" />
+
+    <Button
+        android:id="@+id/btnReport3"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:text="Report 3 (전원과 HeadSet 감지)" />
+</LinearLayout>
